@@ -1,4 +1,4 @@
-Welcome to the GISIS Tools for Seismic Processing wiki!
+Welcome to the GISIS Tools for Seismic Processing Wiki!
 
 # About the Project
 
