@@ -11,3 +11,5 @@ This data can be downloaded directly from the [SEG open data page](https://wiki.
 ![fig1](https://github.com/user-attachments/assets/0af32ed3-9ab5-4da3-92df-e35e0bac17f8)
 
 ## Mobil AVO Viking Graben
+
+This data can be downloaded [from here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header.
