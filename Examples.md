@@ -3,3 +3,7 @@ Before using our scripts with your own data, you may want to run them with the d
 You can find information about the data in the [data](https://github.com/GISIS-UFF/seismic_processing/tree/main/data) repository. For reasons of storage space, the used files are not in the repository. However, you should place all data in your own data repository after downloading the [main repository](https://github.com/GISIS-UFF/seismic_processing) to your computer. Pay attention and check the names of the folders and files in your data directory, they must be exactly the same as those that appear in the scripts!
 
 The scripts discussed here were developed for two different seismic data. They use the functions contained in the managing.py script, found in the [toolbox](https://github.com/GISIS-UFF/seismic_processing/tree/main/toolbox) repository, to make adjustments to the data headers.
+
+# Poland 2D Vibroseis
+
+# Mobil AVO Viking Graben
