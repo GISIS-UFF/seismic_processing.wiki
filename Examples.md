@@ -4,6 +4,6 @@ You can find information about the data in the [data](https://github.com/GISIS-U
 
 The scripts discussed here were developed for two different seismic data. They use the functions contained in the managing.py script, found in the [toolbox](https://github.com/GISIS-UFF/seismic_processing/tree/main/toolbox) repository, to make adjustments to the data headers.
 
-# Poland 2D Vibroseis
+## Poland 2D Vibroseis
 
 # Mobil AVO Viking Graben
