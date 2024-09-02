@@ -6,4 +6,4 @@ The scripts discussed here were developed for two different seismic data. They u
 
 ## Poland 2D Vibroseis
 
-# Mobil AVO Viking Graben
+## Mobil AVO Viking Graben
