@@ -8,6 +8,6 @@ The scripts discussed here were developed for two different seismic data. They u
 
 This data can be downloaded directly from the (SEG open data page)[https://wiki.seg.org/wiki/2D_Vibroseis_Line_001]. The developed script makes necessary adjustments to several keywords in the header, as can be seen in the figures below, in addition to removing some unnecessary seismic traces.
 
-![fig1](https://github.com/user-attachments/assets/437aa7d7-47bd-4c0b-a32d-28c37a1e049c)
+![fig1](https://github.com/user-attachments/assets/0af32ed3-9ab5-4da3-92df-e35e0bac17f8)
 
 ## Mobil AVO Viking Graben
