@@ -6,10 +6,10 @@ The codes discussed here were developed for two different seismic datasets. They
 
 ## Poland 2D Vibroseis
 
-The data and important information about it can be obtained directly from [SEG Open data page](https://wiki.seg.org/wiki/2D_Vibroseis_Line_001]). The developed script makes necessary adjustments to several keywords in the header, as can be seen in the figures below, in addition to removing some unnecessary seismic traces.
+The data, as well as important information about it, can be obtained directly from the [SEG Open data page](https://wiki.seg.org/wiki/2D_Vibroseis_Line_001]). The developed script makes necessary adjustments to several keywords in the header, as can be seen in the figures below, in addition to removing some unnecessary seismic traces.
 
 ![fig1](https://github.com/user-attachments/assets/0af32ed3-9ab5-4da3-92df-e35e0bac17f8)
 
 ## Mobil AVO Viking Graben
 
-This data can be downloaded [from here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header.
+As before, data and relevant information can be obtained [here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header.
