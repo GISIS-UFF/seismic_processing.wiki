@@ -6,7 +6,7 @@ The _managing.py_ script contains functions that are used by other scripts, such
 
 The _import_sgy_file( )_ function imports the _.segy_ data file as a Python object, while the _show_trace_header( )_ function displays the information contained in the data header: the starting position (byte) of each keyword, as well as its range. The figure below shows the output of this function for the North Sea data (before header edition).
 
-![fig3](https://github.com/user-attachments/assets/d6610181-8a6c-4250-824c-c5f126d00e4a)
+![fig3](https://github.com/user-attachments/assets/65085866-2d18-4f0e-b8b5-7c4417079b9b)
 
 The _keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
 
