@@ -8,7 +8,9 @@ The _import_sgy_file( )_ function imports the _.segy_ data file as a Python obje
 
 ![fig3](https://github.com/user-attachments/assets/d6610181-8a6c-4250-824c-c5f126d00e4a)
 
-The keyword_indexes() function generates a list of indexes based on the choice of gather type: shot (src), receiver (rec), offset (off) and cmp (cmp). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the "rec" option for the Viking Graben data.
+The _keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
 
-Header editing can be done using the edit_trace_header( ) function, which allows you to change the values ​​of the specified keywords based on their positions (bytes).
+![fig5](https://github.com/user-attachments/assets/7c4fb5a4-4f9e-49d1-8dc0-3002974c2164)
+
+Header editing can be done using the _edit_trace_header( )_ function, which allows you to change the values ​​of the specified keywords based on their positions (bytes).
 
