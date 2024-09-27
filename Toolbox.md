@@ -2,7 +2,7 @@ Here you will find a brief explanation about the scripts contained in the [toolb
 
 ## Managing.py
 
-The _managing.py_ script contains functions that are used by other scripts, such as those located in [examples](). Some functions are used to print warning messages to the screen, while others are designed to manipulate the data. Brief information about the functions is given in the script itself.
+The _managing.py_ script contains functions that are used by other scripts, such as those located in [examples](https://github.com/GISIS-UFF/seismic_processing/tree/main/examples). Some functions are used to print warning messages to the screen, while others are designed to manipulate the data. Brief information about the functions is given in the script itself.
 
 The _import_sgy_file( )_ function imports the _.segy_ data file as a Python object, while the _show_trace_header( )_ function displays the information contained in the data header: the starting position (byte) of each keyword, as well as its range. The figure below shows the output of this function for the North Sea data (before header edition).
 
