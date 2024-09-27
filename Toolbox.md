@@ -8,7 +8,7 @@ The _import_sgy_file( )_ function imports the _.segy_ data file as a Python obje
 
 ![fig3](https://github.com/user-attachments/assets/65085866-2d18-4f0e-b8b5-7c4417079b9b)
 
-The _keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
+The _get_keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
 
 ![fig5](https://github.com/user-attachments/assets/e3d849f7-9cfd-4649-ba4c-0390e7ac93ba)
 
