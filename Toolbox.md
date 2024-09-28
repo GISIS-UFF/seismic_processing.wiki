@@ -16,5 +16,5 @@ Function _get_full_fold_cmps( )_ uses the _get_keyword_indexes( )_ function to g
 
 ![fig5](https://github.com/user-attachments/assets/6110f5f5-9022-4579-b3d3-255c342f5dfa)
 
-Header editing can be done using the _edit_trace_header( )_ function, which allows you to change the values ​​of the specified keywords based on their positions (bytes).
+Header editing can be done using the _edit_trace_header( )_ function, which allows you to change the values ​​of the specified keywords based on their positions (bytes). See the [examples](https://github.com/GISIS-UFF/seismic_processing/tree/main/examples) to better understand how this function works.
 
