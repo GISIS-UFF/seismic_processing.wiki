@@ -16,6 +16,6 @@ Function _get_full_fold_cmps( )_ uses the _get_keyword_indexes( )_ function to g
 
 ![fig5](https://github.com/user-attachments/assets/6110f5f5-9022-4579-b3d3-255c342f5dfa)
 
-Header editing can be done using the _edit_trace_header( )_ function, which allows you to change the values ​​of the specified keywords based on their positions (bytes). To better understand how this function works, you can look at the codes in the [examples](https://github.com/GISIS-UFF/seismic_processing/tree/main/examples) repository. In the _adjust_mobil_data.py_ script, for example, the keywords _CDP_X_ and _CDP_Y_, whose values ​​are located in bytes 181 and 185, respectively, are calculated and then corrected in the data header (figure below).
+Header editing can be done using the _edit_trace_header( )_ function, which allows you to change the values ​​of the specified keywords based on their positions (bytes). In the _adjust_mobil_data.py_ script, for example, the keywords _CDP_X_ and _CDP_Y_, whose values ​​are located in bytes 181 and 185, respectively, are calculated and then corrected in the data header (figure below). To better understand how this and the other functions work, you can look at the codes in the [examples](https://github.com/GISIS-UFF/seismic_processing/tree/main/examples) repository. 
 
 ![fig6](https://github.com/user-attachments/assets/2f1b795b-7b79-4549-b334-61cceb0586cc)
