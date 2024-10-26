@@ -12,7 +12,7 @@ The _get_keyword_indexes( )_ function generates a list of indexes based on the g
 
 ![fig4](https://github.com/user-attachments/assets/f5b13bfc-6409-4711-9bd1-f0664da6a61b)
 
-Function _get_full_fold_cmps( )_ uses the _get_keyword_indexes( )_ function to generate the index list of _CMPs_ with highest fold value (full fold), that is, the _CMPs_ that are in the most illuminated region. In the figure below, the first line shows the output of the _get_keyword_indexes( )_ function for the _cmp_ option, while the second line shows the output of the _get_full_fold_cmps( )_ function for the same data (North Sea).
+Function _get_full_fold_cmps( )_ uses the _get_keyword_indexes( )_ function to generate the index list of CMPs with highest fold value (full fold), that is, the CMPs that are in the most illuminated region. In the figure below, the first line shows the output of the _get_keyword_indexes( )_ function for the _cmp_ option, while the second line shows the output of the _get_full_fold_cmps( )_ function for the same data (North Sea).
 
 ![fig5](https://github.com/user-attachments/assets/6110f5f5-9022-4579-b3d3-255c342f5dfa)
 
