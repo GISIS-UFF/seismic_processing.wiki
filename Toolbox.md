@@ -9,6 +9,7 @@ The _import_sgy_file( )_ function imports the _.segy_ data file as a Python obje
 ![fig3c](https://github.com/user-attachments/assets/3f4b0aef-487e-4659-94cc-ca636987f213)
 <center>Fig. 1: Output of the _show_trace_header( )_ function for the North Sea data.</center>
 
+
 The _get_keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
 
 ![fig4](https://github.com/user-attachments/assets/60d9f4ab-d13c-4296-8a40-53869d6cd38d)
