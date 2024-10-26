@@ -22,4 +22,4 @@ Header editing can be done using the _edit_trace_header( )_ function, which allo
 
 ## Visualizing.py
 
-The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (source, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow visualization of the data geometry (including a fold map), as well as others for analyzing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
+The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (shot, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow visualization of the data geometry (including a fold map), as well as others for analyzing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
