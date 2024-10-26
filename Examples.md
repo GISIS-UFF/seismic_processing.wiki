@@ -9,7 +9,7 @@ The codes discussed here were developed for two different seismic datasets. They
 The data, as well as important information about it, can be obtained directly from the [SEG Open data page](https://wiki.seg.org/wiki/2D_Vibroseis_Line_001). This is a prestack 2D land vibroseis dataset. The developed script makes necessary adjustments to several keywords in the header, as can be seen in the figures below, in addition to removing some unnecessary seismic traces.
 
 ![fig1](https://github.com/user-attachments/assets/9ab6f837-88ff-4a98-a7fa-a6fb95d9c415)
-<center>Fig. 1: here would be my legend under this graph</center>
+<center>Fig. 1: Header before and after adjustments.</center>
 
 ## Mobil AVO Viking Graben
 
