@@ -42,4 +42,14 @@ Header editing can be done using the _edit_trace_header( )_ function, which allo
 
 The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (shot, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow the analysis of the data geometry (including the fold map), as well as others for visualizing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
 
-Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver gather, _off_ for offset gather and _cmp_ for cmp gather.
+Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver, _off_ for offset and _cmp_ for CMP gather. To choose specific shots, receivers, offsets or CMPs, it is possible to obtain the indexes associated with each of these options with the _get_keyword_indexes( )_ function. If an index is not specified, the first index is plotted. Specifically for CMP and receiver gathers, the first complete data is plotted. Figure 5 shows the first complete CMP gather for Poland data. Using the _get_full_fold_cmps( )_ function for this dataset, it is possible to verify that the first full fold CMP is the one with index 281 (Figure 6).
+
+&nbsp;
+
+![cmp_full_Poland](https://github.com/user-attachments/assets/ee06f1e2-712a-41a2-936a-d6a7ac237dad)
+<center>Fig. 5: First full fold CMP for Poland data.</center>
+
+&nbsp;
+
+![fig6](https://github.com/user-attachments/assets/f749deca-1cf6-423c-b433-85179e424466)
+<center>Fig. 6: Output of the get_full_fold_cmps( ) for the Poland dataset.</center>.</center>
