@@ -42,7 +42,7 @@ Header editing can be done using the _edit_trace_header( )_ function, which allo
 
 The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (shot, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow the analysis of the data geometry (including the fold map), as well as others for visualizing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
 
-Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver, _off_ for offset and _cmp_ for CMP gather. To choose specific shots, receivers, offsets or CMPs, it is possible to obtain the indexes associated with each of these options with the _get_keyword_indexes( )_ function. If an index is not specified, the first index is plotted. Specifically for CMP and receiver gathers, the first complete data is plotted. Figure 5 shows the first complete CMP gather for Poland data. Using the _get_full_fold_cmps( )_ function for this dataset, it is possible to verify that the first full fold CMP is the one with index 281 (Figure 6).
+Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver, _off_ for offset and _cmp_ for CMP gather. To choose specific shots, receivers, offsets or CMPs, it is possible to obtain the indexes associated with each of these options with the _get_keyword_indexes( )_ function. If an index is not specified, the first index is plotted. Specifically for CMP and receiver gathers, the first complete data is plotted. Figure 5 shows the first complete CMP gather for Poland data (_gather(data, key = "cmp")_). Using the _get_full_fold_cmps( )_ function for this dataset, it is possible to verify that the first full fold CMP is the one with index 281 (Figure 6). Figure 5 also can be obtained using the function with the specified index: _gather(data, key = "cmp", index = 281)_. 
 
 &nbsp;
 
@@ -51,5 +51,5 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 
 &nbsp;
 
-![fig6](https://github.com/user-attachments/assets/f749deca-1cf6-423c-b433-85179e424466)
-<center>Fig. 6: Output of the get_full_fold_cmps( ) for the Poland dataset.</center>.</center>
+
+<center>Fig. 6: Output of the get_full_fold_cmps( ) for the Poland dataset.</center>
