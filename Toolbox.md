@@ -13,7 +13,7 @@ The _import_sgy_file( )_ function imports the _.segy_ data file as a Python obje
 
 &nbsp;
 
-The _get_keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data.
+The _get_keyword_indexes( )_ function generates a list of indexes based on the gather choice: shot (_src_), receiver (_rec_), offset (_off_) or cmp (_cmp_). The list will contain the possible indexes to be accessed when the data is organized in that specific gather. The figure shows the output of the function for the _rec_ option for the Viking Graben data (_get_keyword_indexes(data, key = "rec")_).
 
 &nbsp;
 
@@ -41,3 +41,5 @@ Header editing can be done using the _edit_trace_header( )_ function, which allo
 ## Visualizing.py
 
 The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (shot, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow the analysis of the data geometry (including the fold map), as well as others for visualizing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
+
+Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver gather, _off_ for offset gather and _cmp_ for cmp gather.
