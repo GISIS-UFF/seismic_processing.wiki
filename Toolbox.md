@@ -46,7 +46,7 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 
 &nbsp;
 
-![cmp_full_Poland](https://github.com/user-attachments/assets/ee06f1e2-712a-41a2-936a-d6a7ac237dad)
+![cmp_full_Poland](https://github.com/user-attachments/assets/50cf0fc7-8fcb-483c-a677-75e20ffbe7b9)
 <center>Fig. 5: First full fold CMP for Poland data.</center>
 
 &nbsp;
