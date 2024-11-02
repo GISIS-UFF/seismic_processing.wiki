@@ -4,7 +4,7 @@ Here you can find a brief explanation about the scripts contained in the [toolbo
 
 The _managing.py_ script contains functions that are used by other functions or scripts, such as those located in [examples](https://github.com/GISIS-UFF/seismic_processing/tree/main/examples), to manage the data and its processing. Some functions are used to print warning messages to the screen, while others are designed to really manipulate the data. Brief information about these functions is given in the script itself.
 
-The _import_sgy_file( )_ function imports the _.segy_ data file as a Python object, while the _show_trace_header( )_ function displays the information contained in the data header: the starting position (byte) of the information associated with each keyword, as well as its range of values. The figure below shows the output of this function for the North Sea data (before header edition).
+The _import_sgy_file( )_ function imports the _.segy_ data file as a Python object, while the _show_trace_header( )_ function displays the information contained in the data header: the starting position (byte) of the information associated with each keyword, as well as its range of values. The figure below shows the output of this function for the North Sea data (after header edition).
 
 &nbsp;
 
@@ -42,7 +42,7 @@ Header editing can be done using the _edit_trace_header( )_ function, which allo
 
 The _visualizing.py_ script contains functions that allow visualization of gathers in different domains (shot, receiver, offset and CMP), including a function that shows the difference between two gathers for a specific domain. The code also includes functions that allow the analysis of the data geometry (including the fold map), as well as others for visualizing the amplitude spectrum, the _fk_ Fourier transform and the Radon transform.
 
-Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver, _off_ for offset and _cmp_ for CMP gather. To choose specific shots, receivers, offsets or CMPs, it is possible to obtain the indexes associated with each of these options with the _get_keyword_indexes( )_ function. If an index is not specified, the first index is plotted. Specifically for CMP and receiver gathers, the first complete data is plotted. Figure 5 shows the first complete CMP gather for Poland data (_gather(data, key = "cmp")_). Using the _get_full_fold_cmps( )_ function for this dataset, it is possible to verify that the first full fold CMP is the one with index 281. Figure 5 also can be obtained using the function with the specified index: _gather(data, key = "cmp", index = 281)_. 
+Function _gather( )_ allows viewing of data in different domains, with this being specified according to the chosen header keyword: _src_ for shot gather, _rec_ for receiver, _off_ for offset and _cmp_ for CMP gather. To choose specific shots, receivers, offsets or CMPs, it is possible to obtain the indexes associated with each of these options with the _get_keyword_indexes( )_ function. If an index is not specified, the first index is plotted. Specifically for CMP and receiver gathers, the first complete data is plotted. Figure 5 shows the first complete CMP gather for Poland data (_gather(data, key = "cmp")_). Using the _get_full_fold_cmps( )_ function for this dataset, it is possible to verify that the first full fold CMP is the one with index 281. Figure 5 also can be obtained using the function with the specified index: _gather(data, key = "cmp", index = 281)_. In Figure 6, a near offset is plotted for the same data previously used (_gather(data, key = "off", index = 7500)_).
 
 &nbsp;
 
@@ -50,6 +50,9 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 <center>Fig. 5: First full fold CMP for Poland data.</center>
 
 &nbsp;
-![offset_7500_Poland](https://github.com/user-attachments/assets/8f68e82d-fc7d-4407-80cc-220bdcb3b658)
+
+![offset_7500_Poland](https://github.com/user-attachments/assets/c606a249-573b-4a93-aeec-ff0d4c673ca7)
+<center>Fig. 6: Offset 7500 for the Poland dataset.</center>
+
 
 
