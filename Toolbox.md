@@ -54,4 +54,6 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 ![offset_7500_Poland](https://github.com/user-attachments/assets/c606a249-573b-4a93-aeec-ff0d4c673ca7)
 <center>Fig. 6: Offset 7500 for the Poland dataset.</center>
 
+&nbsp;
+
 Visualization of the data geometry is possible through the _geometry( )_ function. Just like the previous function, information can be obtained according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). Also as in the _gather( )_ function, if an index is not specified, the first index is plotted and, specifically for CMP and receiver gathers, the first complete data is plotted. 
