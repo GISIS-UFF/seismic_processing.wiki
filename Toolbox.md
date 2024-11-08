@@ -56,14 +56,14 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 
 &nbsp;
 
-Visualization of the data geometry is possible through the _geometry( )_ function. Just like the previous function, information can be obtained according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). Also as in the _gather( )_ function, if an index is not specified, the first index is plotted and, specifically for CMP and receiver gathers, the first complete data is plotted. Figure 7 shows the output of the _geometry( )_ function (option _src_) for the last record in the Poland dataset, whose acquisition geometry is split-spread. The complete geometry is shown on the left side, while the local geometry for the specific domain is shown on the right side.
+Visualization of the data geometry is possible through the _geometry( )_ function. Just like the previous function, information can be obtained according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). Also as in the _gather( )_ function, if an index is not specified, the first index is plotted and, specifically for CMP and receiver gathers, the first complete data is plotted. Figure 7 shows the output of the _geometry( )_ function (option _src_) for the last record in the Poland dataset (_geometry(data, key = "src", index = 1201)_), whose acquisition geometry is split-spread. The complete geometry is shown on the left side, while the local geometry for the specified domain is shown on the right side. The outcome of the function for the last shot on the North Sea dataset (_geometry(data, key = "src", index = 1003)_), with end-on geometry, is shown in Figure 8. As before, the complete geometry is shown on the left, while the local geometry for the specified domain is shown on the right.
 
 &nbsp;
 
-
-<center>Fig. 7: Offset 7500 for the Poland dataset.</center>
+![geom_Poland_src1201](https://github.com/user-attachments/assets/07ed14b8-3aaf-487d-bff0-66b86fef12ee)
+<center>Fig. 7: Complete geometry and local geometry for the last record on the Poland dataset.</center>
 
 &nbsp;
 
-
-<center>Fig. 8: Offset 7500 for the Poland dataset.</center>
+![geom_NorthSea_src1003](https://github.com/user-attachments/assets/0f848e0f-5245-46b4-b16f-36e2c3451920)
+<center>Fig. 8: Complete geometry and local geometry for the last shot on the Viking Graben data.</center>
