@@ -6,11 +6,14 @@ The codes discussed here were developed for two different seismic datasets. They
 
 ## Poland 2D Vibroseis
 
-The data, as well as important information about it, can be obtained directly from the [SEG Open data page](https://wiki.seg.org/wiki/2D_Vibroseis_Line_001). This is a prestack 2D land vibroseis dataset. The developed script makes necessary adjustments to several keywords in the header, as can be seen in the figures below, in addition to removing some unnecessary seismic traces.
+The data, as well as important information about it, can be obtained directly from the [SEG Open data page](https://wiki.seg.org/wiki/2D_Vibroseis_Line_001). This is a prestack 2D land vibroseis dataset. The developed script makes necessary adjustments to several keywords in the header, as can be seen in the Figure 1, in addition to removing some unnecessary seismic traces.
 
 ![fig1](https://github.com/user-attachments/assets/9ab6f837-88ff-4a98-a7fa-a6fb95d9c415)
 <center>Fig. 1: Header before and after adjustments.</center>
 
 ## Mobil AVO Viking Graben
 
-As before, data and relevant information can be obtained [here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). This marine dataset was obtained in the North Sea. The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header.
+As before, data and relevant information can be obtained [here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). This marine dataset was obtained in the North Sea. The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header. Figure 2 shows the changes in the header.
+
+![fig7](https://github.com/user-attachments/assets/21e2f431-5bf2-4519-b9a1-d3154926b58b)
+<center>Fig. 2: Header before and after adjustments.</center>
