@@ -15,5 +15,5 @@ The data, as well as important information about it, can be obtained directly fr
 
 As before, data and relevant information can be obtained [here](https://wiki.seg.org/wiki/Mobil_AVO_viking_graben_line_12). This marine dataset was obtained in the North Sea. The script determines the _x_ and _y_ CMP coordinates from the _x_ and _y_ coordinates of the source and receiver. This information is then included in the header. Figure 2 shows the changes in the header.
 
-![fig7](https://github.com/user-attachments/assets/21e2f431-5bf2-4519-b9a1-d3154926b58b)
+![fig7](https://github.com/user-attachments/assets/3215e12b-122b-4428-8d6b-0c7eb82db18e)
 <center>Fig. 2: Header before and after adjustments.</center>
