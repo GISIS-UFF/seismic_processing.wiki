@@ -67,3 +67,9 @@ Visualization of the data geometry is possible through the _geometry( )_ functio
 
 ![geom_NorthSea_src1003](https://github.com/user-attachments/assets/0f848e0f-5245-46b4-b16f-36e2c3451920)
 <center>Fig. 8: Complete geometry and local geometry for the last shot on the Viking Graben data.</center>
+
+&nbsp;
+
+A fold map can be constructed for the chosen header keyword using the _fold_geometry( )_ function. Figure 9 shows the fold map for the first full fold CMP of the Poland dataset, the one with index 281, as indicated by the _get_full_fold_cmps( )_ function.
+
+<center>Fig. 9: Fold map obtained with the _fold_geometry( )_ function for the Poland dataset ().</center>
