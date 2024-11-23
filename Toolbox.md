@@ -70,15 +70,15 @@ Visualization of the data geometry is possible through the _geometry( )_ functio
 
 &nbsp;
 
-A fold map can be constructed for the chosen header keyword using the _fold_geometry( )_ function. Figure 9 shows the fold map for the _cmp_ option and the Poland dataset. Using the function without specifying an index results in the plotting for the first index of the chosen keyword, as shown in Figure 10, which shows the fold map for the first shot in the North Sea data (in the specific case of the _shot_ option, not specifying the key produces the same result).
+A fold map can be constructed for the specified data using the _fold_geometry( )_ function. Figures 9 and 10 show the fold maps for the Poland and North Sea datasets, respectively. 
 
 &nbsp;
 
 ![fold_cmp_281_Poland](https://github.com/user-attachments/assets/d6e59b16-3985-4e45-a844-62c8efcef9f1)
-<center>Fig. 9: Fold map obtained with the _fold_geometry( )_ function for the Poland dataset (fold_geometry(data, key = "cmp", index = 281)).</center>
+<center>Fig. 9: Fold map obtained with the _fold_geometry( )_ function for the Poland dataset.</center>
 
 &nbsp;
 
-<center>Fig. 10: Fold map obtained with the _fold_geometry( )_ function for the Poland dataset (fold_geometry(data, key = "shot")).</center>
+<center>Fig. 10: Fold map obtained with the _fold_geometry( )_ function for the North Sea data.</center>
 
 &nbsp;
