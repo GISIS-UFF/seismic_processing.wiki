@@ -75,10 +75,10 @@ A fold map can be constructed for the specified data using the _fold_geometry( )
 &nbsp;
 
 ![fold_cmp_281_Poland](https://github.com/user-attachments/assets/d6e59b16-3985-4e45-a844-62c8efcef9f1)
-<center>Fig. 9: Fold map obtained with the _fold_geometry( )_ function for the Poland dataset.</center>
+<center>Fig. 9: Fold map obtained with the fold_geometry( ) function for the Poland dataset.</center>
 
 &nbsp;
 
-<center>Fig. 10: Fold map obtained with the _fold_geometry( )_ function for the North Sea data.</center>
+<center>Fig. 10: Fold map obtained with the fold_geometry( ) function for the North Sea data.</center>
 
 &nbsp;
