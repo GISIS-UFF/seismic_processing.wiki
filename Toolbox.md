@@ -84,7 +84,9 @@ A fold map can be constructed for the specified data using the _fold_geometry( )
 
 &nbsp;
 
-The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spectra for all traces of a given gather according to a specific header keyword (options are _src_, _rec_ and _cmp_). It also shows the amplitude spectrum  for a given trace, which can be specified by the _trace_number_ parameter. In fact, the function also works when none of the options are specified. In that case, the default is _src_ (shot gather). A common gather can be specified by the _index_ parameter. If an index is not specified, the first possible index is plotted and, especially in the case of receiver and CMP gathers, the first complete data is plotted. Figure 11 shows the results when the function _fourier_fx_domain(data, trace_number = 30)_ is applied to the GISIS synthetic data. In this case, the amplitude spectra for all traces of the first shot gather are shown, in addition to the spectrum of trace number 30.Figure 12 displays the amplitude spectra for all traces in CMP gather 281 of Poland dataset, the first full fold CMP. Trace 30 and its amplitude spectrum are also shown. The _fmax_ parameter allows the user to specify a maximum frequency for visualization. 
+The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spectra for all traces of a given gather according to a specific header keyword (options are _src_, _rec_ and _cmp_). It also shows the amplitude spectrum  for a given trace, which can be specified by the _trace_number_ parameter. In fact, the function also works when none of the options are specified (_key_ parameter). In that case, the default is _src_, and a shot gather is plotted. 
+
+A common gather can be specified by the _index_ parameter. If an index is not specified, the first possible index is plotted and, especially in the case of receiver and CMP gathers, the first complete data is plotted. Figure 11 shows the results when the function _fourier_fx_domain(data, trace_number = 30)_ is applied to the GISIS synthetic data. In this case, the amplitude spectra for all traces of the first shot gather are shown, in addition to the spectrum of trace number 30. Figure 12 displays the amplitude spectra for all traces in CMP gather 281 of Poland dataset, the first full fold CMP. Trace 30 and its amplitude spectrum are also shown. The _fmax_ parameter allows the user to specify a maximum frequency for visualization. 
 
 &nbsp;
 
@@ -94,5 +96,5 @@ The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spec
 &nbsp;
 
 ![fourier_cmp281_tr30_Poland](https://github.com/user-attachments/assets/70cfad65-a46d-475e-b566-b28e23bb5d89)
-<center>Fig. 12: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown ().</center>
+<center>Fig. 12: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown.</center>
 
