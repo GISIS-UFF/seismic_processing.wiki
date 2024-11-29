@@ -84,4 +84,4 @@ A fold map can be constructed for the specified data using the _fold_geometry( )
 
 &nbsp;
 
-The f(x) function allows the user to obtain the amplitude spectrum for all traces of a given data according to a specific keyword. It is also possible to obtain the amplitude spectrum for just one trace.
+The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spectra for all traces of a given gather according to a specific header keyword. It is also possible to obtain the amplitude spectrum  for just one trace. When plotting all traces in a gather, the header keyword options are _src_, _rec_ and _cmp_, with the index specifying the common gather. If the index is not specified, the first possible index is plotted and, especially in the case of receiver and CMP gathers, the first complete data is plotted. The _fmax_ parameter allows the user to specify a maximum frequency for visualization. When the goal is to visualize the amplitude spectrum of a single trace, the trace number must be specified (parameter _trace_number_).
