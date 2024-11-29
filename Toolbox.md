@@ -83,3 +83,5 @@ A fold map can be constructed for the specified data using the _fold_geometry( )
 <center>Fig. 10: Fold map for the North Sea data.</center>
 
 &nbsp;
+
+The f(x) function allows the user to obtain the amplitude spectrum for all traces of a given data according to a specific keyword. It is also possible to obtain the amplitude spectrum for just one trace.
