@@ -56,7 +56,9 @@ Function _gather( )_ allows viewing of data in different domains, with this bein
 
 &nbsp;
 
-Visualization of the data geometry is possible through the _geometry( )_ function. Just like the previous function, information can be obtained according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). Also as in the _gather( )_ function, if an index is not specified, the first index is plotted and, specifically for CMP and receiver gathers, the first complete data is plotted. Figure 7 shows the output of the _geometry( )_ function (option _src_) for the last record in the Poland dataset (_geometry(data, key = "src", index = 1201)_), whose acquisition geometry is split-spread. The complete geometry is shown on the left side, while the local geometry for the specified domain is shown on the right side. The outcome of the function for the last shot on the North Sea dataset (_geometry(data, key = "src", index = 1003)_), with end-on geometry, is shown in Figure 8. As before, the complete geometry is shown on the left, while the local geometry for the specified domain is shown on the right.
+Visualization of the data geometry is possible through the _geometry( )_ function. Just like the previous function, information can be obtained according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). Also as in the _gather( )_ function, if an index is not specified, the first index is plotted and, specifically for CMP and receiver gathers, the first complete data is plotted. The syntax _geometry(data)_ plots the first shot gather geometry. 
+
+Figure 7 shows the output of the _geometry( )_ function (option _src_) for the last record in the Poland dataset (_geometry(data, key = "src", index = 1201)_), whose acquisition geometry is split-spread. The complete geometry is shown on the left side, while the local geometry for the specified domain is shown on the right side. The outcome of the function for the last shot on the North Sea dataset (_geometry(data, key = "src", index = 1003)_), with end-on geometry, is shown in Figure 8. As before, the complete geometry is shown on the left, while the local geometry for the specified domain is shown on the right.
 
 &nbsp;
 
@@ -84,17 +86,12 @@ A fold map can be constructed for the specified data using the _fold_geometry( )
 
 &nbsp;
 
-The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spectra for all traces of a given gather according to a specific header keyword (options are _src_, _rec_ and _cmp_). It also shows the amplitude spectrum  for a given trace, which can be specified by the _trace_number_ parameter. In fact, the function also works when none of the options are specified (_key_ parameter). In that case, the default is _src_, and a shot gather is plotted. 
+The _fourier_fx_domain( )_ function allows the user to obtain the amplitude spectra for all traces of a given gather according to a specific header keyword (_key_ parameter). As usual, a common gather can be specified by the _index_ parameter. It also shows the amplitude spectrum  for a given trace, which can be specified by the _trace_number_ parameter. The _fmax_ parameter allows the user to specify a maximum frequency for visualization. In fact, the function works when none of these options are specified (_fourier_fx_domain( )_). In that case, the default is _src_, and an analysis of the first shot gather is plotted. 
 
-A common gather can be specified by the _index_ parameter. If an index is not specified, the first possible index is plotted and, especially in the case of receiver and CMP gathers, the first complete data is plotted. Figure 11 shows the results when the function _fourier_fx_domain(data, trace_number = 30)_ is applied to the GISIS synthetic data. In this case, the amplitude spectra for all traces of the first shot gather are shown, in addition to the spectrum of trace number 30. Figure 12 displays the amplitude spectra for all traces in CMP gather 281 of Poland dataset, the first full fold CMP. Trace 30 and its amplitude spectrum are also shown. The _fmax_ parameter allows the user to specify a maximum frequency for visualization. 
-
-&nbsp;
-
-
-<center>Fig. 11: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown ().</center>
+Figure 11 shows the results when the function _fourier_fx_domain(data, key = "cmp", trace_number = 30)_ is applied to the Poland data. In this case, the amplitude spectra for all traces in CMP gather 281, the first full fold CMP, are shown. It is also possible to observe that trace number 30 and its amplitude spectra are shown separately.
 
 &nbsp;
 
 ![fourier_cmp281_tr30_Poland](https://github.com/user-attachments/assets/70cfad65-a46d-475e-b566-b28e23bb5d89)
-<center>Fig. 12: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown.</center>
+<center>Fig. 11: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown.</center>
 
