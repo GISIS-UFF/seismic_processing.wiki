@@ -95,3 +95,13 @@ Figure 11 shows the results when the function _fourier_fx_domain(data, key = "cm
 ![fourier_cmp281_tr30_Poland](https://github.com/user-attachments/assets/70cfad65-a46d-475e-b566-b28e23bb5d89)
 <center>Fig. 11: Amplitude spectra for all traces in CMP gather 281 of Poland dataset, with emphasis on the spectrum of trace 30, also shown.</center>
 
+&nbsp;
+
+Data analysis using the _f-k_ transform can be obtained using the _fourier_fk_domain( )_ function. It works in a similar way to the _fourier_fx_domain( )_ function, without the option to specify the trace, since it is a two-dimensional analysis tool. Figura 12 shows the output of the function for the first shot (_index_=3) of the North Sea data (_fourier_fk_domain(data, key = "src")_).
+
+&nbsp;
+
+![shot_3_North_Sea](https://github.com/user-attachments/assets/d1920e45-5e54-4d16-b684-5089d32695e8)
+<center>Fig. 12: f_k analysis for the first shot of the Viking Graben dataset.</center>
+
+&nbsp;
