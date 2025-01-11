@@ -105,3 +105,5 @@ Data analysis using the _f-k_ transform can be obtained using the _fourier_fk_do
 <center>Fig. 12: f_k analysis for the first shot of the Viking Graben dataset.</center>
 
 &nbsp;
+
+#Another important analysis tool, the Radon transform, can be obtained with the _radon_transform( )_function. The _key_ and _index_ parameters work as in the previous transforms, but there are other optional parameters such as _style_, which specifies the type of transform (_linear_, _parabolic_ and _hyperbolic_), and _vmin_ and _vmax_, which specify the minimum and maximun velocities. 
