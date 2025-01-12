@@ -111,3 +111,5 @@ Data analysis using the _f-k_ transform can be obtained using the _fourier_fk_do
 &nbsp;
 
 [//]: # "<center>Fig. 13: .</center>"
+
+[//]: # "The _difference( )_ function plots the difference between prestack gathers according to a specific header keyword (_src_, _rec_, _off_ or _cmp_, with the default being _src_). As in the case of other functions, the _index_ parameter selects a common gather and, if it is not present, the first index for the specified header keyword is plotted (for _cmp_ and _rec_ gathers, the first complete data is plotted). This This function is particularly useful for comparing a gather before and after a filter has been applied. For this reason, we will see examples when filter-related functions are discussed."
